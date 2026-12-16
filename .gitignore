@@ -1,3 +1,11 @@
 .env
-state.json
+accounts.json
+collected_links.json
+memory.json
+group_state.json
+login_status.json
+pending_*.json
+pw_x_profile/
+tg_profile/
 __pycache__/
+.pw-browsers/
